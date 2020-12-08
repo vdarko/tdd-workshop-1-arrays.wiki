@@ -22,8 +22,9 @@ Participants will gain more practical knowledge on Test Driven Development (TDD)
 # Topics
 Topics can be split by test types and used tools, e.g.:
 ## Test pyramid
-1. what are unit tests
-1. what's the difference between unit and integration tests?
+Why are there different types of tests in test pyramid and who should implement them:
+1. (j)unit tests
+1. what's the difference between unit and integration tests? Mockito?
 1. who implements end-to-end tests (FE or BE dev, QA?)
 Useful link: https://miro.medium.com/max/2444/1*Tcj3OsK8Kou7tCMQgeeCuw.png
 
@@ -47,10 +48,10 @@ Some examples of tasks that can be implemented on workshops:
 1. game of life: [link](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) and [link](https://youtu.be/C2vgICfQawE)
 1. ... any suggestion from you?
 
-# Bonus:
-1. how to implement performance tests
+# Bonus
+1. how to implement (simple) performance tests
 
-Used technology stack and services: 
+# Used technology stack and services
 1. jdk8
 1. maven
 1. junit 5
